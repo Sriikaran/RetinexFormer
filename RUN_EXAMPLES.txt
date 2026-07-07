@@ -1,0 +1,8 @@
+Example 1: Single image processing
+run_inference.bat --input my_test_images\dark_photo.jpg --output my_outputs
+
+Example 2: Entire folder processing
+run_inference.bat --input my_test_images --output my_outputs
+
+Example 3: Custom input/output paths
+run_inference.bat --input "C:\Users\Name\Pictures\low_light" --output "D:\Enhanced_Photos"
